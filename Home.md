@@ -17,3 +17,5 @@ module.exports = {
 ```
 
 https://storybook.js.org/docs/react/configure/webpack#extending-storybooks-webpack-config
+
+https://stackoverflow.com/questions/45660679/import-scss-file-with-storybook
