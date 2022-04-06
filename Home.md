@@ -15,3 +15,5 @@ module.exports = {
   addons: ['@storybook/preset-scss'],
 };
 ```
+
+https://storybook.js.org/docs/react/configure/webpack#extending-storybooks-webpack-config
